@@ -1,6 +1,6 @@
 # ParaKhata 24/7
 
-![image alt](https://github.com/srayanabiswas16-code/ParaKhata/blob/aee8cce0e65c1ff19cb85f2fe160f1661845010b/readme-banner.jpg)]
+![image alt](https://github.com/srayanabiswas16-code/ParaKhata/blob/aee8cce0e65c1ff19cb85f2fe160f1661845010b/readme-banner.jpg)
 
 A memory-backed khata and late-night order desk for a neighbourhood departmental store in Kolkata.
 Built for Studio1 Buildathon 2026, PS-02 (Digital Khata for Neighbourhood Retail), on **Path 1: Geniffy inside a product**.
