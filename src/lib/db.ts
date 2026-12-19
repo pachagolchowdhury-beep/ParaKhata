@@ -10,7 +10,10 @@ import type { OrderLine } from "./types";
 // and check that every customer/order belongs to it.
 export const SHOP_ID = "shop_demo";
 
-const DB_PATH = process.env.PARAKHATA_DB ?? path.join(process.cwd(), "data", "parakhata.db");
+const DB_PATH =
+  process.env.PARAKHATA_DB ??
+  (process.env.VERCEL ? "/tmp/parakhata.db" : path.join(process.cwd(), "data", "parakhata.db"));
+
 
 const SCHEMA = `
 CREATE TABLE IF NOT EXISTS shops (
